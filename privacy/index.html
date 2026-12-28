@@ -3,39 +3,37 @@
 <head>
 <meta charset="utf-8">
 <title>سياسة خصوصية مسودّة</title>
-<meta name="claude:search" content="Privacy policy of the Musawada study notebook app, in Arabic and English. Explains what stays on the device, optional iCloud sync, what the handwriting library sends, purchases, permissions and how to delete data. Ruled notebook look with blue ink.">
+<meta name="claude:search" content="Privacy policy of the Musawada notebook app, in Arabic and English: what stays on the device, optional iCloud sync, what the handwriting library sends, purchases, permissions and how to delete data. Navy bar with the app icon over ruled paper with a red margin and a 3D stack of notebooks, then the policy on a white sheet.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../img/icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#fbfcfe,#1d2024);--ink:light-dark(#1a2340,#e9e6dc);--soft:light-dark(#4d5878,#b3b8bf);--blue:light-dark(#22408f,#9db8ff);--line:light-dark(#b4cdea,#3a4250);--red:light-dark(#c62f2f,#ff8a65);--fill:light-dark(#fff3b0,#4a4220)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:24px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.85 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
-main{max-width:760px;margin:auto;padding:48px 24px 72px}
-article+article{margin-top:72px;padding-top:56px;border-top:2px solid var(--blue)}
-h1{font-size:clamp(32px,7vw,46px);line-height:1.25;margin:0;color:var(--blue)}
-h2{font-size:22px;line-height:1.4;margin:40px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--line)}
-p{margin:0 0 12px}ul{margin:0 0 12px;padding-inline-start:22px}li{margin-bottom:8px}
-a{color:var(--blue);text-underline-offset:4px}a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-.date{color:var(--soft);font-size:15px;margin:8px 0 28px}
-.sum{font-size:20px;line-height:1.75;font-weight:600}
-.lang{display:inline-block;padding:10px 0;font-weight:600}
-[lang=en]{line-height:1.7}
-</style>
+<link rel="stylesheet" href="../site.css">
 </head>
 <body>
 <main>
 <article id="ar">
-<a class="lang" href="#en" lang="en" dir="ltr">English</a>
+<nav class="bar"><div>
+<a class="brand" href="../"><img src="../img/icon.png" alt="">مسودّة</a>
+<a href="../support/">الدعم</a>
+<a href="./" aria-current="page">الخصوصية</a>
+<a href="#en" lang="en">English</a>
+</div></nav>
+<header class="hero"><div>
+<div>
 <h1>سياسة خصوصية مسودّة</h1>
-<p class="date">آخر تحديث: 28 ديسمبر 2026</p>
 <p class="sum">دفاترك محفوظة على جهازك. ما عندنا حسابات ولا خوادم، وما نقدر نشوف اللي تكتبه أو ترسمه أو تسجّله.</p>
+<p class="date">آخر تحديث: 28 ديسمبر 2026</p>
+</div>
+<img src="../img/notebooks.webp" alt="" width="340" height="340">
+</div></header>
+<div class="page">
+<div class="sheet">
 <p>هذي السياسة تخص تطبيق مسودّة (Musawada) على iOS وأندرويد. «نحن» تعني مطوّر التطبيق.</p>
-
+<section>
 <h2>ما نجمع بياناتك</h2>
 <p>ما نطلب اسمك ولا بريدك ولا رقمك. ما فيه إعلانات، ولا نتتبعك، ولا نبيع أي بيانات. ملاحظاتك وصورك وملفاتك وتسجيلاتك وبطاقاتك ومهامك محفوظة داخل التطبيق على جهازك، وما توصلنا.</p>
-
+</section>
+<section>
 <h2>متى تطلع بيانات من جهازك؟</h2>
 <ul>
 <li><strong>مزامنة iCloud، إذا شغّلتها أنت.</strong> متوفرة على أجهزة أبل ومقفلة من البداية. تحفظ نسخة من دفاترك وصورها وتسجيلاتها وبطاقاتك ومهامك واختباراتك وأيام مذاكرتك ومعدلك في iCloud الخاص بك، عشان تشوفها على أجهزتك. ما نقدر نوصل لها، وتحكمها <a href="https://www.apple.com/legal/privacy/">سياسة خصوصية أبل</a>.</li>
@@ -44,17 +42,21 @@ a{color:var(--blue);text-underline-offset:4px}a:focus-visible{outline:3px solid 
 <li><strong>مكتبة التعرّف على الخط من Google.</strong> التفاصيل في القسم الجاي.</li>
 <li><strong>الشراء من المتجر.</strong> التفاصيل تحت.</li>
 </ul>
-
+</section>
+<section>
 <h2>التعرّف على الخط</h2>
 <p>نستخدم مكتبة ML Kit من Google. تحويل كتابتك لنص يصير على جهازك، وما تنرسل كتابتك ولا النص الناتج لـ Google. المكتبة تحمّل ملفات اللغة من Google.</p>
 <p>المكتبة نفسها ترسل لـ Google معلومات تقنية لقياس الأداء والاستخدام وإصلاح الأعطال: نوع الجهاز، وإصدار النظام والتطبيق، وسرعة الأداء، واللغات المستخدمة، ومعرّف خاص بتثبيت التطبيق ما يقصد به تحديد هويتك. ما توصلنا هذي المعلومات، وما فيه زر داخل التطبيق يوقفها. للتفاصيل: <a href="https://developers.google.com/ml-kit/terms">شروط وخصوصية ML Kit</a> و<a href="https://policies.google.com/privacy">سياسة خصوصية Google</a>.</p>
-
+</section>
+<section>
 <h2>الاشتراك والشراء</h2>
 <p>الدفع يتم كامل عن طريق App Store أو Google Play، وما نشوف بيانات بطاقتك. التطبيق يسأل المتجر هل عندك اشتراك، ويحفظ الجواب على جهازك. المتجر يعطينا تقارير عن المبيعات، وممكن تشمل رقم الطلب والمنتج والبلد، ونستخدمها للمحاسبة والدعم فقط.</p>
-
+</section>
+<section>
 <h2>البحث في كلام المحاضرة</h2>
 <p>على iOS 26 وأحدث، نستخدم ميزة تحويل الكلام لنص من أبل. التحويل يصير على جهازك، وما ينرسل التسجيل ولا النص. الجهاز يحمّل ملف اللغة من أبل أول مرة. النص ينحفظ مع التسجيل وينحذف معه، وتشمله المزامنة والنسخ الاحتياطي.</p>
-
+</section>
+<section>
 <h2>الأذونات</h2>
 <p>كلها اختيارية، وتقدر توقفها في أي وقت من إعدادات جهازك:</p>
 <ul>
@@ -64,7 +66,8 @@ a{color:var(--blue);text-underline-offset:4px}a:focus-visible{outline:3px solid 
 <li><strong>Face ID أو Touch ID أو رمز الجهاز:</strong> لفتح الدفاتر اللي قفلتها. التحقق يسويه نظام الجهاز، وما نشوف بصمتك ولا وجهك.</li>
 <li><strong>الإشعارات:</strong> لتذكيرك بالاختبارات والمهام. التذكير ينجدول على جهازك نفسه.</li>
 </ul>
-
+</section>
+<section>
 <h2>مدة الحفظ والحذف</h2>
 <ul>
 <li>بياناتك تبقى لين تحذفها أنت. تقدر تحذف أي دفتر أو صفحة أو تسجيل من التطبيق.</li>
@@ -73,30 +76,50 @@ a{color:var(--blue);text-underline-offset:4px}a:focus-visible{outline:3px solid 
 <li>لحذف نسخة iCloud: افتح إعدادات الجهاز، ثم اسمك، ثم iCloud، ثم إدارة التخزين، واختر مسودّة واحذف بياناتها. إيقاف المزامنة لحاله ما يحذفها.</li>
 <li>ما عندنا نسخة من دفاترك، لذلك ما نقدر نحذفها أو نسترجعها لك.</li>
 </ul>
-
+</section>
+<section>
 <h2>الأطفال والطلاب الصغار</h2>
 <p>التطبيق يفيد كل المراحل الدراسية. ما نطلب من أي طفل معلومات شخصية. المعلومات التقنية اللي ترسلها مكتبة Google تنطبق على كل المستخدمين. إذا كان الطالب صغير، ننصح ولي الأمر يقرأ هذي السياسة ويقرر معه استخدام المزامنة والتسجيل.</p>
-
+</section>
+<section>
 <h2>حقوقك</h2>
 <p>بياناتك بيدك: تشوفها وتعدّلها وتصدّرها وتحذفها من التطبيق مباشرة. وإذا كان لك سؤال أو طلب يخص خصوصيتك، راسلنا ونرد عليك.</p>
-
+</section>
+<section>
 <h2>تعديل السياسة</h2>
 <p>إذا تغيّر شي، نحدّث هذي الصفحة وتاريخها. وإذا كان التغيير مهم، ننبهك داخل التطبيق.</p>
-
+</section>
+<section>
 <h2>تواصل معنا</h2>
 <p>البريد: <a href="mailto:developerrawad@gmail.com" dir="ltr">developerrawad@gmail.com</a></p>
+</section>
+</div>
+</div>
 </article>
 
 <article id="en" lang="en" dir="ltr">
-<a class="lang" href="#ar" lang="ar" dir="rtl">العربية</a>
+<nav class="bar"><div>
+<a class="brand" href="../"><img src="../img/icon.png" alt="">Musawada</a>
+<a href="../support/#en">Support</a>
+<a href="./#en" aria-current="page">Privacy</a>
+<a href="#ar" lang="ar">العربية</a>
+</div></nav>
+<header class="hero"><div>
+<div>
 <h1>Musawada privacy policy</h1>
-<p class="date">Last updated: 28 December 2026</p>
 <p class="sum">Your notebooks are kept on your device. We have no accounts and no servers, and we can't see what you write, draw or record.</p>
+<p class="date">Last updated: 28 December 2026</p>
+</div>
+<img src="../img/notebooks.webp" alt="" width="340" height="340">
+</div></header>
+<div class="page">
+<div class="sheet">
 <p>This policy covers the Musawada app (مسودّة) on iOS and Android. “We” means the developer of the app.</p>
-
+<section>
 <h2>We don't collect your data</h2>
 <p>We don't ask for your name, email or phone number. There are no ads, we don't track you, and we don't sell any data. Your notes, pictures, files, recordings, flashcards and to-dos are stored inside the app on your device and never reach us.</p>
-
+</section>
+<section>
 <h2>When data leaves your device</h2>
 <ul>
 <li><strong>iCloud sync, if you turn it on.</strong> Available on Apple devices and off by default. It keeps a copy of your notebooks with their pictures and recordings, flashcards, to-dos, exams, study days and GPA in your own iCloud so your devices show the same content. We can't access it. <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a> applies.</li>
@@ -105,17 +128,21 @@ a{color:var(--blue);text-underline-offset:4px}a:focus-visible{outline:3px solid 
 <li><strong>Google's handwriting library.</strong> See the next section.</li>
 <li><strong>Store purchases.</strong> See below.</li>
 </ul>
-
+</section>
+<section>
 <h2>Handwriting recognition</h2>
 <p>We use Google's ML Kit library. Your handwriting is turned into text on your device. Neither the handwriting nor the resulting text is sent to Google. The library downloads its language files from Google.</p>
 <p>The library itself sends Google technical information used for diagnostics and to measure performance and usage: device model, system and app version, speed, the languages used, and an identifier for this installation that isn't intended to identify you. We don't receive this information, and the app has no switch to turn it off. See <a href="https://developers.google.com/ml-kit/terms">ML Kit terms and privacy</a> and <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
-
+</section>
+<section>
 <h2>Subscriptions and purchases</h2>
 <p>The App Store or Google Play handles the whole payment, and we never see your card details. The app asks the store whether you have a subscription and keeps the answer on your device. The store gives us sales reports, which may include the order number, product and country. We use them only for accounting and support.</p>
-
+</section>
+<section>
 <h2>Searching what was said</h2>
 <p>On iOS 26 and later we use Apple's speech to text. It runs on your device, and neither the recording nor the text is sent anywhere. The device downloads the language from Apple the first time. The text is kept with the recording and deleted with it, and is included in sync and backups.</p>
-
+</section>
+<section>
 <h2>Permissions</h2>
 <p>All are optional, and you can turn them off at any time in your device settings:</p>
 <ul>
@@ -125,7 +152,8 @@ a{color:var(--blue);text-underline-offset:4px}a:focus-visible{outline:3px solid 
 <li><strong>Face ID, Touch ID or the device passcode:</strong> to open notebooks you locked. Your device checks it; we never see your face or fingerprint.</li>
 <li><strong>Notifications:</strong> to remind you of exams and to-dos. Reminders are scheduled on your device.</li>
 </ul>
-
+</section>
+<section>
 <h2>How long data is kept, and deleting it</h2>
 <ul>
 <li>Your data stays until you delete it. You can delete any notebook, page or recording in the app.</li>
@@ -134,19 +162,27 @@ a{color:var(--blue);text-underline-offset:4px}a:focus-visible{outline:3px solid 
 <li>To delete the iCloud copy: open your device's Settings, tap your name, iCloud, Manage Storage, then choose Musawada and delete its data. Turning sync off doesn't delete it.</li>
 <li>We have no copy of your notebooks, so we can't delete or recover them for you.</li>
 </ul>
-
+</section>
+<section>
 <h2>Children and younger students</h2>
 <p>The app is useful at every school stage. We don't ask any child for personal information. The technical information sent by Google's library applies to all users. For younger students, we suggest a parent reads this policy and decides with them about sync and recording.</p>
-
+</section>
+<section>
 <h2>Your rights</h2>
 <p>Your data is in your hands: view, change, export and delete it directly in the app. If you have a privacy question or request, write to us and we'll reply.</p>
-
+</section>
+<section>
 <h2>Changes to this policy</h2>
 <p>If something changes, we'll update this page and its date. We'll tell you in the app about important changes.</p>
-
+</section>
+<section>
 <h2>Contact</h2>
 <p>Email: <a href="mailto:developerrawad@gmail.com" dir="ltr">developerrawad@gmail.com</a></p>
+</section>
+</div>
+</div>
 </article>
 </main>
+<footer>© 2026 مسودّة · Musawada</footer>
 </body>
 </html>

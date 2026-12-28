@@ -1,0 +1,74 @@
+/* Musawada's look: navy ink, ruled paper with a red margin, 3D art. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#e9eef6,#16181b);--paper:light-dark(#fbfcfe,#1d2024);--card:light-dark(#fff,#1a1d21);
+  --ink:light-dark(#1a2340,#e9e6dc);--soft:light-dark(#5a6688,#a2a8b0);--navy:light-dark(#1c2b6b,#131518);
+  --blue:light-dark(#22408f,#9db8ff);--rule:light-dark(#b4cdea,#30353b);--margin:light-dark(#e57373,#ff8a65);
+  --line:light-dark(#d6deeb,#2c3035);--red:light-dark(#c62f2f,#ff8a65);--tint:light-dark(#e8eff9,#22262b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--blue);text-underline-offset:4px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:8px}
+
+/* Only one language shows: Arabic, or English at #en. */
+main:has(#en:target) #ar{display:none}
+#en{display:none}#en:target{display:block}
+
+.bar{background:var(--navy);color:#fff}
+.bar div{max-width:1080px;margin:auto;padding:12px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;font-size:20px;margin-inline-end:auto}
+.brand img{width:40px;height:40px;border-radius:10px;box-shadow:0 2px 8px #0005}
+.bar a:not(.brand){color:#c9d6f0;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center}
+.bar a[aria-current]{background:#ffffff29;color:#fff}
+.bar a:not(.brand):hover{color:#fff}
+
+/* Ruled paper with a red margin, like the app icon. */
+.hero{background:linear-gradient(to left,transparent 52px,var(--margin) 52px 54px,transparent 54px),repeating-linear-gradient(to bottom,var(--paper) 0 39px,var(--rule) 39px 40px);border-bottom:1px solid var(--line)}
+[dir=ltr] .hero{background:linear-gradient(to right,transparent 52px,var(--margin) 52px 54px,transparent 54px),repeating-linear-gradient(to bottom,var(--paper) 0 39px,var(--rule) 39px 40px)}
+.hero>div{max-width:1080px;margin:auto;padding:40px 20px 40px 20px;padding-inline-start:84px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:24px;align-items:center}
+.hero img{width:100%;max-width:340px;justify-self:center;-webkit-mask-image:radial-gradient(closest-side,#000 72%,transparent 100%);mask-image:radial-gradient(closest-side,#000 72%,transparent 100%)}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.15;margin:0 0 12px;color:var(--blue)}
+.sum{font-size:20px;line-height:1.7;font-weight:600;margin:0 0 18px;max-width:34em}
+.date{color:var(--soft);font-size:15px;margin:0}
+.mail{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 22px;border-radius:14px;background:var(--blue);color:light-dark(#fff,#16181b);font-weight:700;text-decoration:none;box-shadow:0 6px 16px #22408f40;margin-bottom:14px}
+.mail:hover{filter:brightness(1.1)}
+
+.page{max-width:860px;margin:0 auto;padding:32px 20px 64px}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 32px 28px;box-shadow:0 10px 30px #1a234012}
+.sheet>p:first-child{margin-top:20px;color:var(--soft)}
+.sheet section+section{border-top:1px dashed var(--line)}
+h2{font-size:21px;line-height:1.45;margin:22px 0 8px;color:var(--ink);display:flex;gap:10px;align-items:baseline}
+h2::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--blue);transform:translateY(-2px)}
+p{margin:0 0 12px}ul{margin:0 0 14px;padding-inline-start:22px}li{margin-bottom:8px}li::marker{color:var(--blue)}
+strong{color:var(--ink)}
+
+/* Free vs subscription, side by side. */
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin:0 0 28px}
+.plans div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.plans div+div{background:var(--navy);color:#fff;border-color:transparent}
+.plans h3{margin:0 0 6px;font-size:18px}
+.plans ul{margin:0;padding-inline-start:20px}.plans li{margin:4px 0}
+.plans div+div li::marker{color:#9db8ff}
+
+/* Questions open one by one. */
+.faq{display:grid;gap:12px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 22px}
+details[open]{box-shadow:0 8px 24px #1a234014}
+summary{cursor:pointer;list-style:none;font-weight:700;font-size:18px;padding:16px 0;min-height:56px;display:flex;align-items:center;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-inline-start:auto;flex:none;width:30px;height:30px;border-radius:50%;background:var(--tint);color:var(--blue);display:grid;place-items:center;font-size:20px;line-height:1}
+details[open] summary::after{content:"−"}
+details>div{padding:0 0 14px}
+.more{margin-top:28px;color:var(--soft)}
+
+footer{text-align:center;color:var(--soft);font-size:14px;padding:0 20px 40px}
+footer a{color:var(--soft)}
+
+@media(max-width:720px){
+  .hero>div{grid-template-columns:minmax(0,1fr);padding-inline-start:72px;padding-block:28px}
+  .hero img{max-width:190px;grid-row:1}
+  .sheet{padding:6px 20px 20px}
+  details{padding:0 16px}
+}
+@media(prefers-reduced-motion:no-preference){details[open]>div{animation:in .25s ease}@keyframes in{from{opacity:0;transform:translateY(-4px)}}}
